@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المهندس محمد علي - مطور ويب ومحلل بيانات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Main Style/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-wrapper">
+            <div class="spinner"></div>
+            <div class="spinner"></div>
+            <div class="spinner"></div>
+        </div>
+        <div class="loading-text" data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</div>
+    </div>
+
+    <!-- Background Animation -->
+    <div class="bg-animation"></div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="#services" data-ar="خدماتي" data-en="Services">خدماتي</a></li>
+                <li><a href="#portfolio" data-ar="أعمالي" data-en="Portfolio">أعمالي</a></li>
+                <li><a href="#skills" data-ar="مهاراتي" data-en="Skills">مهاراتي</a></li>
+                <li><a href="#certificates" data-ar="شهاداتي" data-en="Certificates">شهاداتي</a></li>
+                <li><a href="#contact" data-ar="تواصل معي" data-en="Contact">تواصل معي</a></li>
+                <li><button class="lang-switch" id="langSwitch" onclick="toggleLanguage()">English</button></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="animated-content">
+                    <h2>
+                        <span data-ar="مرحباً، أنا" data-en="Hello, I'm">مرحباً، أنا</span><br>
+                        <span class="gradient-text" data-ar="المهندس محمد علي" data-en="Engineer Mohammed Ali">المهندس محمد علي</span>
+                    </h2>
+                    <p>
+                        <span class="typed-text"></span>
+                    </p>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-ar="تواصل معي" data-en="Contact Me">تواصل معي</a>
+                    <a href="#" class="btn btn-outline" data-ar="تحميل السيرة الذاتية" data-en="Download CV">تحميل السيرة الذاتية</a>
+                </div>
+
+                <div class="social-icons">
+                    <a href="https://linkedin.com" target="_blank" class="social-icon linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://github.com" target="_blank" class="social-icon github"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://facebook.com" target="_blank" class="social-icon facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="image/Mohamed Ali.png" alt="Developer workspace" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-title fade-in">
+            <h2><span class="gradient-text" data-ar="خدماتي" data-en="My Services">خدماتي</span></h2>
+            <p data-ar="أقدم حلول تقنية متكاملة لمشروعك" data-en="I provide integrated technical solutions for your project">أقدم حلول تقنية متكاملة لمشروعك</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+                <h3 data-ar="تطوير المواقع" data-en="Web Development">تطوير المواقع</h3>
+                <p data-ar="تطوير مواقع احترافية سريعة ومتجاوبة باستخدام أحدث تقنيات الويب" data-en="Developing professional, fast and responsive websites using the latest web technologies">تطوير مواقع احترافية سريعة ومتجاوبة باستخدام أحدث تقنيات الويب</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+                <h3 data-ar="المتاجر الإلكترونية" data-en="E-Commerce">المتاجر الإلكترونية</h3>
+                <p data-ar="بناء متاجر إلكترونية متكاملة مع أنظمة دفع وشحن آمنة" data-en="Building integrated online stores with secure payment and shipping systems">بناء متاجر إلكترونية متكاملة مع أنظمة دفع وشحن آمنة</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3 data-ar="الصيانة والدعم" data-en="Maintenance & Support">الصيانة والدعم</h3>
+                <p data-ar="دعم فني مستمر وصيانة دورية لضمان استمرارية عمل موقعك" data-en="Continuous technical support and periodic maintenance to ensure your site's continuity">دعم فني مستمر وصيانة دورية لضمان استمرارية عمل موقعك</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-rocket"></i></div>
+                <h3 data-ar="تحسين الأداء" data-en="Performance Optimization">تحسين الأداء</h3>
+                <p data-ar="تحسين سرعة وأداء المواقع لتجربة مستخدم أفضل" data-en="Improving website speed and performance for better user experience">تحسين سرعة وأداء المواقع لتجربة مستخدم أفضل</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-spider"></i></div>
+                <h3 data-ar="سحب البيانات" data-en="Web Scraping">سحب البيانات</h3>
+                <p data-ar="استخراج البيانات من المواقع بطريقة احترافية وآمنة" data-en="Professional and secure data extraction from websites">استخراج البيانات من المواقع بطريقة احترافية وآمنة</p>
+            </div>
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                <h3 data-ar="تحليل البيانات" data-en="Data Analysis">تحليل البيانات</h3>
+                <p data-ar="تحليل البيانات وإنشاء تقارير تفاعلية باستخدام أدوات متقدمة" data-en="Data analysis and creating interactive reports using advanced tools">تحليل البيانات وإنشاء تقارير تفاعلية باستخدام أدوات متقدمة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="section-title fade-in">
+            <h2><span class="gradient-text" data-ar="أعمالي" data-en="My Portfolio">أعمالي</span></h2>
+            <p data-ar="مشاريع أفخر بإنجازها" data-en="Projects we are proud to accomplish">مشاريع نفخر بإنجازها</p>
+        </div>
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all" data-ar="كل المشاريع" data-en="All Projects">كل المشاريع</button>
+            <button class="filter-btn" data-filter="development" data-ar="البرمجة" data-en="Development">البرمجة</button>
+            <button class="filter-btn" data-filter="data" data-ar="تحليل البيانات" data-en="Data Analysis">تحليل البيانات</button>
+        </div>
+        <div class="portfolio-grid" id="portfolioGrid"></div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="section-title fade-in">
+            <h2><span class="gradient-text" data-ar="مهاراتي" data-en="My Skills">مهاراتي</span></h2>
+            <p data-ar="التقنيات والأدوات التي أتقنها" data-en="Technologies and tools I master">التقنيات والأدوات التي أتقنها</p>
+        </div>
+        <div class="skills-container">
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+                <h3>HTML</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+                <h3>CSS</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-python"></i></div>
+                <h3>Python</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-wordpress"></i></div>
+                <h3>WordPress</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-brands fa-bootstrap"></i></div>
+                <h3>Bootstrap</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-solid fa-file-excel"></i></div>
+                <h3>Excel</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-solid fa-chart-simple"></i></div>
+                <h3>Power BI</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-solid fa-table"></i></div>
+                <h3>Tableau</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                <h3>SQL</h3>
+            </div>
+            <div class="skill-card fade-in">
+                <div class="skill-icon"><i class="fa-solid fa-sheet-plastic"></i></div>
+                <h3>Google Sheets</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <div class="section-title fade-in">
+            <h2><span class="gradient-text" data-ar="شهاداتي" data-en="My Certificates">شهاداتي</span></h2>
+            <p data-ar="الشهادات والإنجازات المهنية" data-en="Professional certificates and achievements">الشهادات والإنجازات المهنية</p>
+        </div>
+        <div class="certificates-grid" id="certificatesGrid"></div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="section-title fade-in">
+            <h2><span class="gradient-text" data-ar="تواصل معي" data-en="Contact Me">تواصل معي</span></h2>
+            <p data-ar="دعنا نبدأ مشروعك القادم" data-en="Let's start your next project">دعنا نبدأ مشروعك القادم</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item fade-in">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div>
+                        <h4 data-ar="الهاتف" data-en="Phone">الهاتف</h4>
+                        <p>+966 56 162 6332</p>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div>
+                        <h4 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h4>
+                        <p>mohamedalimohamed218@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item fade-in">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div>
+                        <h4 data-ar="الموقع" data-en="Location">الموقع</h4>
+                        <p data-ar="الرياض، السعودية" data-en="Riyadh, Saudi Arabia">الرياض، السعودية</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form fade-in" id="contactForm">
+                <div class="success-message" id="successMessage">
+                    <i class="fas fa-check-circle"></i> <span data-ar="تم إرسال رسالتك بنجاح! سأتواصل معك قريباً." data-en="Your message has been sent successfully! I will contact you soon.">تم إرسال رسالتك بنجاح! سأتواصل معك قريباً.</span>
+                </div>
+                <div class="form-group">
+                    <label data-ar="الاسم" data-en="Name">الاسم</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label data-ar="الرسالة" data-en="Message">الرسالة</label>
+                    <textarea name="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p data-ar="© 2026 جميع الحقوق محفوظة - المهندس محمد علي" data-en="© 2026 All Rights Reserved - Mohamed Ali">&copy; 2026 جميع الحقوق محفوظة - لـ المهندس محمد علي
+
+    <!-- Scroll to top button -->
+    <button class="scroll-top" id="scrollTop"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">×</button>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <div class="modal-tags" id="modalTags"></div>
+            <a href="#" target="_blank" id="modalLink" class="btn btn-primary" style="width: 100%; text-align: center;" data-ar="مشاهدة المشروع" data-en="View Project">مشاهدة المشروع</a>
+        </div>
+    </div>
+
+    <!-- Certificate Gallery Modal -->
+    <div class="cert-modal" id="certModal">
+        <button class="cert-close" onclick="closeCertModal()"><i class="fa-solid fa-xmark"></i></button>
+        <button class="cert-nav-btn cert-prev" onclick="changeCert(-1)"><i class="fa-solid fa-chevron-right"></i></button>
+        
+        <div class="cert-container">
+            <div class="cert-image-wrapper">
+                <img src="" alt="Certificate" class="cert-image" id="certImage">
+            </div>
+            <h3 id="certTitle"></h3>
+        </div>
+
+        <button class="cert-nav-btn cert-next" onclick="changeCert(1)"><i class="fa-solid fa-chevron-left"></i></button>
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/961626332" target="_blank" class="whatsapp-btn" title="تواصل عبر واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="JS/main.js"></script>
+</body>
+</html>
